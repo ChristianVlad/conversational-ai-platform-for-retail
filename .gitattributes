@@ -1,0 +1,11 @@
+experiments/*.ipynb linguist-vendored
+*.ipynb linguist-vendored
+
+*.html linguist-vendored
+mobile-app/web-build/* linguist-vendored
+
+*.html linguist-vendored
+
+.expo/** linguist-vendored
+
+docs/** linguist-documentations
